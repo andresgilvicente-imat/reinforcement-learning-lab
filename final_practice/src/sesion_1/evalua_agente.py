@@ -17,8 +17,12 @@ import argparse
 
 import numpy as np
 
-from agente import AgenteLineal
-from evaluacion import SEMILLA_VALIDACION, evalua, posiciones_aleatorias
+from final_practice.src.sesion_1.agente import AgenteLineal
+from final_practice.src.sesion_1.evaluacion import (
+    SEMILLA_VALIDACION,
+    evalua,
+    posiciones_aleatorias,
+)
 
 
 def main():
@@ -26,8 +30,12 @@ def main():
         description="Evalúa un agente guardado con su política greedy.",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
-    parser.add_argument("fichero", help="Fichero .npz guardado con main.py --guarda")
-    parser.add_argument("--n", type=int, default=100, help="Número de posiciones.")
+    parser.add_argument(
+        "fichero", help="Fichero .npz guardado con main.py --guarda"
+    )
+    parser.add_argument(
+        "--n", type=int, default=100, help="Número de posiciones."
+    )
     parser.add_argument("--seed", type=int, default=SEMILLA_VALIDACION)
     args = parser.parse_args()
 

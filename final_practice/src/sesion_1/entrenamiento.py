@@ -25,7 +25,10 @@ import random
 
 import numpy as np
 
-from evaluacion import evalua, posiciones_aleatorias
+from final_practice.src.sesion_1.evaluacion import (
+    evalua,
+    posiciones_aleatorias,
+)
 
 NUM_POSICIONES_VALIDACION = 100
 
@@ -102,7 +105,9 @@ def entrena(
     for k in range(num_episodios):
         epsilon = float(programa_epsilon(k, num_episodios))
         if not 0.0 <= epsilon <= 1.0:
-            raise ValueError(f"epsilon = {epsilon} en el episodio {k}: fuera de [0, 1]")
+            raise ValueError(
+                f"epsilon = {epsilon} en el episodio {k}: fuera de [0, 1]"
+            )
         try:
             with np.errstate(over="ignore", invalid="ignore"):
                 retorno, n_pasos, exito = episodio(

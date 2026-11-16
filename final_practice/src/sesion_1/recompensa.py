@@ -48,7 +48,13 @@ def recompensa(pos, nueva_pos, colision, objetivo):
     import numpy as np
     from collections import deque
 
-    from env import AGENT_STEP, HEIGHT, WIDTH, in_target, is_collision
+    from final_practice.src.sesion_1.env import (
+        AGENT_STEP,
+        HEIGHT,
+        WIDTH,
+        in_target,
+        is_collision,
+    )
 
     GAMMA = 0.99  # el γ de main.py (GAMMA); el shaping debe usar el mismo
     H = 0.05  # resolución de la rejilla de distancias (m)
@@ -68,7 +74,12 @@ def recompensa(pos, nueva_pos, colision, objetivo):
             i, j = cola.popleft()
             for di, dj in ((1, 0), (-1, 0), (0, 1), (0, -1)):
                 a, b = i + di, j + dj
-                if 0 <= a < nx and 0 <= b < ny and libre[a, b] and dist[a, b] == np.inf:
+                if (
+                    0 <= a < nx
+                    and 0 <= b < ny
+                    and libre[a, b]
+                    and dist[a, b] == np.inf
+                ):
                     dist[a, b] = dist[i, j] + H
                     cola.append((a, b))
         # Celdas del borde cuyo centro choca pero que el agente puede pisar:
@@ -90,7 +101,11 @@ def recompensa(pos, nueva_pos, colision, objetivo):
         i = min(max(int(x / H), 0), dist.shape[0] - 1)
         j = min(max(int(y / H), 0), dist.shape[1] - 1)
         d = dist[i, j]
-        return -d if np.isfinite(d) else -float(np.nanmax(dist[np.isfinite(dist)]))
+        return (
+            -d
+            if np.isfinite(d)
+            else -float(np.nanmax(dist[np.isfinite(dist)]))
+        )
 
     if objetivo:
         base, phi_sig = 100.0, 0.0  # terminal: Φ = 0

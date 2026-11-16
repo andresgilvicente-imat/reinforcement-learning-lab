@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from env import NavigationEnv
+from final_practice.src.sesion_1.env import NavigationEnv
 
 # Ningún punto de partida necesita más de 60 pasos para llegar al objetivo.
 MAX_PASOS_EVALUACION = 200
@@ -64,16 +64,24 @@ def evalua(agente, posiciones, max_pasos=MAX_PASOS_EVALUACION) -> dict:
     for k, posicion in enumerate(posiciones):
         obs, _ = env.reset(options={"posicion": posicion})
         while True:
-            obs, _, terminated, truncated, _ = env.step(agente.accion_greedy(obs))
+            obs, _, terminated, truncated, _ = env.step(
+                agente.accion_greedy(obs)
+            )
             if terminated or truncated:
                 break
         pasos[k] = env.steps
-        final[k] = OBJETIVO if env.target else CHOQUE if env.collision else SIN_LLEGAR
+        final[k] = (
+            OBJETIVO
+            if env.target
+            else CHOQUE if env.collision else SIN_LLEGAR
+        )
     exito = final == OBJETIVO
     return {
         "llegadas": int(exito.sum()),
         "tasa_exito": float(exito.mean()),
-        "pasos_medios": float(pasos[exito].mean()) if exito.any() else float("nan"),
+        "pasos_medios": (
+            float(pasos[exito].mean()) if exito.any() else float("nan")
+        ),
         "pasos": pasos,
         "final": final.astype(str),
     }

@@ -15,8 +15,11 @@ Hay que completar dos funciones:
 
 from __future__ import annotations
 
-from agente import epsilon_greedy, valores_q  # noqa: F401  (en los huecos)
-from entrenamiento import (
+from final_practice.src.sesion_1.agente import (
+    epsilon_greedy,
+    valores_q,
+)  # noqa: F401  (en los huecos)
+from final_practice.src.sesion_1.entrenamiento import (
     entrena,
     es_exito,
 )  # noqa: F401  (es_exito, en el hueco)

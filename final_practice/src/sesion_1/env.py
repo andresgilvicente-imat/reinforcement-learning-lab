@@ -79,12 +79,19 @@ def draw_environment(ax) -> None:
     ax.set_aspect("equal")
     for ox, oy, ow, oh in OBSTACLES:
         ax.add_patch(
-            Rectangle((ox, oy), ow, oh, facecolor="indianred", edgecolor="darkred")
+            Rectangle(
+                (ox, oy), ow, oh, facecolor="indianred", edgecolor="darkred"
+            )
         )
     tx, ty, tw, th = TARGET_AREA
     ax.add_patch(
         Rectangle(
-            (tx, ty), tw, th, facecolor="lightgreen", edgecolor="green", alpha=0.6
+            (tx, ty),
+            tw,
+            th,
+            facecolor="lightgreen",
+            edgecolor="green",
+            alpha=0.6,
         )
     )
 
@@ -102,10 +109,12 @@ class NavigationEnv(gym.Env):
 
     metadata = {"render_modes": ["human", "rgb_array"], "render_fps": 20}
 
-    def __init__(self, recompensa=None, max_steps=MAX_STEPS, render_mode=None):
+    def __init__(
+        self, recompensa=None, max_steps=MAX_STEPS, render_mode=None
+    ):
         super().__init__()
         if recompensa is None:
-            from recompensa import recompensa
+            from final_practice.src.sesion_1.recompensa import recompensa
         self.recompensa = recompensa
         self.max_steps = int(max_steps)
         self.render_mode = render_mode
@@ -157,7 +166,9 @@ class NavigationEnv(gym.Env):
 
         terminated = self.collision or self.target
         truncated = (not terminated) and self.steps >= self.max_steps
-        reward = float(self.recompensa(pos, new_pos, self.collision, self.target))
+        reward = float(
+            self.recompensa(pos, new_pos, self.collision, self.target)
+        )
         return self._get_obs(), reward, terminated, truncated, {}
 
     # ------------------------------------------------------------- internos
@@ -213,7 +224,9 @@ if __name__ == "__main__":
     env = NavigationEnv(recompensa=lambda *_: 0.0, render_mode="human")
     obs, _ = env.reset(seed=0)
     for _ in range(10):
-        obs, reward, terminated, truncated, _ = env.step(env.action_space.sample())
+        obs, reward, terminated, truncated, _ = env.step(
+            env.action_space.sample()
+        )
         print(f"obs = {obs}  terminated = {terminated}")
         env.render()
         if terminated or truncated:

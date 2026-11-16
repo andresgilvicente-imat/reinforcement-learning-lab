@@ -13,8 +13,11 @@ Hay que completar dos funciones:
 
 from __future__ import annotations
 
-from agente import epsilon_greedy, valores_q  # noqa: F401  (en los huecos)
-from entrenamiento import (
+from final_practice.src.sesion_1.agente import (
+    epsilon_greedy,
+    valores_q,
+)  # noqa: F401  (en los huecos)
+from final_practice.src.sesion_1.entrenamiento import (
     entrena,
     es_exito,
 )  # noqa: F401  (es_exito, en el hueco)
@@ -72,7 +75,7 @@ def episodio_q_learning(env, agente, alpha, gamma, epsilon, rng):
 
     obs, _ = env.reset()  # obs = [x, y, colision, objetivo]
     activos = agente.activos(obs)
-    
+
     steps = 0
     retorno = 0
 
@@ -88,7 +91,9 @@ def episodio_q_learning(env, agente, alpha, gamma, epsilon, rng):
         retorno += r
 
         q2 = valores_q(agente.w, activos2)
-        accion2 = epsilon_greedy(q2, 0, rng) # Change if we want more speed to just make greedy
+        accion2 = epsilon_greedy(
+            q2, 0, rng
+        )  # Change if we want more speed to just make greedy
 
         agente.w[accion, activos] += alpha * (
             ((r if terminated else r + gamma * q2[accion2]) - q[accion])

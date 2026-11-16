@@ -59,7 +59,9 @@ SEMILLA_TEST = 4242
 N_SEL = 1000
 EPISODIOS = 2000
 GAMMA = 0.99
-W_DIVERGE = 1e4  # |w| por encima de esto: divergencia (q̂ real está en [-100, 100])
+W_DIVERGE = (
+    1e4  # |w| por encima de esto: divergencia (q̂ real está en [-100, 100])
+)
 
 EPISODIOS_FN = {"sarsa": episodio_sarsa, "q_learning": episodio_q_learning}
 EPSILON_CODIGO = {"sarsa": epsilon_sarsa, "q_learning": epsilon_q_learning}
@@ -88,10 +90,10 @@ def recompensa_fn(nombre):
         return None
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     if nombre == "shaping":
-        import recompensa_shaping
+        import final_practice.src.sesion_1.experiments.recompensa_shaping as recompensa_shaping
 
         return recompensa_shaping.recompensa
-    import recompensa_base
+    import final_practice.src.sesion_1.experiments.recompensa_base as recompensa_base
 
     return recompensa_base.recompensa
 
@@ -105,7 +107,9 @@ def camino_minimo(x0, y0, max_desp=45):
     while cola:
         (i, j), d = cola.popleft()
         for dx, dy in MOVES.values():
-            ni, nj = i + int(round(dx / AGENT_STEP)), j + int(round(dy / AGENT_STEP))
+            ni, nj = i + int(round(dx / AGENT_STEP)), j + int(
+                round(dy / AGENT_STEP)
+            )
             if (ni, nj) in vistos or abs(ni) > max_desp or abs(nj) > max_desp:
                 continue
             x, y = x0 + ni * AGENT_STEP, y0 + nj * AGENT_STEP
@@ -166,7 +170,9 @@ def _init(pos_sel, min_sel):
 
 def entrena_y_evalua(cfg):
     t0 = time.time()
-    coder = TileCoder(n_tiles=tiles_xy(cfg["n_tiles"]), num_tilings=cfg["num_tilings"])
+    coder = TileCoder(
+        n_tiles=tiles_xy(cfg["n_tiles"]), num_tilings=cfg["num_tilings"]
+    )
     env = NavigationEnv(recompensa=recompensa_fn(cfg["recompensa"]))
     agente = AgenteLineal(coder, num_acciones=4, q0=cfg["q0"])
     alpha = cfg["rho"] / cfg["num_tilings"]
@@ -177,83 +183,151 @@ def entrena_y_evalua(cfg):
     fila = dict(cfg, alpha=alpha, eps=str(cfg["eps"]))
     try:
         h = entrena(
-            env, agente, _vigilado(EPISODIOS_FN[cfg["algoritmo"]]), programa,
-            EPISODIOS, alpha, GAMMA, seed=cfg["seed"],
+            env,
+            agente,
+            _vigilado(EPISODIOS_FN[cfg["algoritmo"]]),
+            programa,
+            EPISODIOS,
+            alpha,
+            GAMMA,
+            seed=cfg["seed"],
         )
     except Exception:  # noqa: BLE001  divergencia (o pesos no finitos)
-        return dict(fila, diverge=1, llegadas=0, tasa=0.0, choques=np.nan,
-                    extra=np.nan, pasos_entreno=np.nan, segundos=time.time() - t0)
+        return dict(
+            fila,
+            diverge=1,
+            llegadas=0,
+            tasa=0.0,
+            choques=np.nan,
+            extra=np.nan,
+            pasos_entreno=np.nan,
+            segundos=time.time() - t0,
+        )
     r = evalua(agente, _POS["pos"])
     ok = r["final"] == "objetivo"
     extra = (r["pasos"][ok] - _POS["min"][ok]).mean() if ok.any() else np.nan
     return dict(
-        fila, diverge=0, llegadas=r["llegadas"], tasa=r["tasa_exito"],
-        choques=int((r["final"] == "choque").sum()), extra=extra,
-        pasos_entreno=int(h["pasos"].sum()), wmax=float(np.abs(agente.w).max()),
+        fila,
+        diverge=0,
+        llegadas=r["llegadas"],
+        tasa=r["tasa_exito"],
+        choques=int((r["final"] == "choque").sum()),
+        extra=extra,
+        pasos_entreno=int(h["pasos"].sum()),
+        wmax=float(np.abs(agente.w).max()),
         segundos=time.time() - t0,
     )
 
 
 # ----------------------------------------------------------------------- main
 def main():
-    p = argparse.ArgumentParser(description=__doc__,
-                                formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--algoritmo", choices=["sarsa", "q_learning"], required=True)
-    p.add_argument("--rho", type=float, nargs="+", required=True,
-                   help="Paso efectivo alpha*num_tilings.")
-    p.add_argument("--n_tiles", type=str, nargs="+", default=["10"],
-                   help="Tiles por dimensión: '12' (12x12) o '12x16' (x por y).")
-    p.add_argument("--recompensa", choices=["src", "base", "shaping"], nargs="+",
-                   default=["src"],
-                   help="src = lo que haya en src/recompensa.py (lo que se entrega); "
-                        "base = experiments/recompensa_base.py (+100/-100/-1); "
-                        "shaping = experiments/recompensa_shaping.py")
+    p = argparse.ArgumentParser(
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    p.add_argument(
+        "--algoritmo", choices=["sarsa", "q_learning"], required=True
+    )
+    p.add_argument(
+        "--rho",
+        type=float,
+        nargs="+",
+        required=True,
+        help="Paso efectivo alpha*num_tilings.",
+    )
+    p.add_argument(
+        "--n_tiles",
+        type=str,
+        nargs="+",
+        default=["10"],
+        help="Tiles por dimensión: '12' (12x12) o '12x16' (x por y).",
+    )
+    p.add_argument(
+        "--recompensa",
+        choices=["src", "base", "shaping"],
+        nargs="+",
+        default=["src"],
+        help="src = lo que haya en src/recompensa.py (lo que se entrega); "
+        "base = experiments/recompensa_base.py (+100/-100/-1); "
+        "shaping = experiments/recompensa_shaping.py",
+    )
     p.add_argument("--num_tilings", type=int, nargs="+", default=[8])
     p.add_argument("--q0", type=float, nargs="+", default=[0.0])
-    p.add_argument("--eps", type=str, nargs="+", default=["codigo"],
-                   help="'codigo' o 'ini,fin,f1,f2' (p. ej. 0.7,0,0.2,0.85).")
+    p.add_argument(
+        "--eps",
+        type=str,
+        nargs="+",
+        default=["codigo"],
+        help="'codigo' o 'ini,fin,f1,f2' (p. ej. 0.7,0,0.2,0.85).",
+    )
     p.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
     p.add_argument("--n_sel", type=int, default=N_SEL)
-    p.add_argument("--test", action="store_true",
-                   help="Evalúa en las posiciones de TEST (solo para los finales).")
-    p.add_argument("--procesos", type=int, default=max(1, (os.cpu_count() or 2) - 2))
+    p.add_argument(
+        "--test",
+        action="store_true",
+        help="Evalúa en las posiciones de TEST (solo para los finales).",
+    )
+    p.add_argument(
+        "--procesos", type=int, default=max(1, (os.cpu_count() or 2) - 2)
+    )
     p.add_argument("--salida", type=str, required=True)
     a = p.parse_args()
 
-    eps = [e if e == "codigo" else tuple(float(v) for v in e.split(",")) for e in a.eps]
+    eps = [
+        e if e == "codigo" else tuple(float(v) for v in e.split(","))
+        for e in a.eps
+    ]
     cfgs = [
-        dict(algoritmo=a.algoritmo, rho=rho, n_tiles=normaliza_tiles(nt),
-             num_tilings=ntl, q0=q0, eps=e, recompensa=rec, seed=s)
+        dict(
+            algoritmo=a.algoritmo,
+            rho=rho,
+            n_tiles=normaliza_tiles(nt),
+            num_tilings=ntl,
+            q0=q0,
+            eps=e,
+            recompensa=rec,
+            seed=s,
+        )
         for rho, nt, ntl, q0, e, rec, s in itertools.product(
-            a.rho, a.n_tiles, a.num_tilings, a.q0, eps, a.recompensa, a.seeds)
+            a.rho, a.n_tiles, a.num_tilings, a.q0, eps, a.recompensa, a.seeds
+        )
     ]
     semilla = SEMILLA_TEST if a.test else SEMILLA_SEL
-    print(f"{len(cfgs)} entrenamientos · posiciones: {a.n_sel} (semilla {semilla}) "
-          f"· {a.procesos} procesos")
+    print(
+        f"{len(cfgs)} entrenamientos · posiciones: {a.n_sel} (semilla {semilla}) "
+        f"· {a.procesos} procesos"
+    )
     pos, minimos = posiciones_y_minimos(a.n_sel, semilla)
 
     salida = Path(a.salida)
     salida.parent.mkdir(parents=True, exist_ok=True)
     nueva = not salida.exists()
     t0 = time.time()
-    with Pool(a.procesos, initializer=_init, initargs=(pos, minimos)) as pool, \
-            open(salida, "a", newline="") as f:
+    with Pool(
+        a.procesos, initializer=_init, initargs=(pos, minimos)
+    ) as pool, open(salida, "a", newline="") as f:
         escritor = None
-        for i, fila in enumerate(pool.imap_unordered(entrena_y_evalua, cfgs), 1):
+        for i, fila in enumerate(
+            pool.imap_unordered(entrena_y_evalua, cfgs), 1
+        ):
             fila["conjunto"] = "test" if a.test else "sel"
             if escritor is None:
                 campos = list(fila) + (["wmax"] if "wmax" not in fila else [])
-                escritor = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore")
+                escritor = csv.DictWriter(
+                    f, fieldnames=campos, extrasaction="ignore"
+                )
                 if nueva:
                     escritor.writeheader()
             escritor.writerow(fila)
             f.flush()
-            print(f"[{i}/{len(cfgs)} {time.time() - t0:5.0f}s] rho={fila['rho']} "
-                  f"tiles={fila['n_tiles']} tilings={fila['num_tilings']} "
-                  f"q0={fila['q0']} eps={fila['eps']} rec={fila['recompensa']} "
-                  f"seed={fila['seed']} -> "
-                  f"{'DIVERGE' if fila['diverge'] else ''} llegadas={fila['llegadas']} "
-                  f"extra={fila['extra']:.2f}")
+            print(
+                f"[{i}/{len(cfgs)} {time.time() - t0:5.0f}s] rho={fila['rho']} "
+                f"tiles={fila['n_tiles']} tilings={fila['num_tilings']} "
+                f"q0={fila['q0']} eps={fila['eps']} rec={fila['recompensa']} "
+                f"seed={fila['seed']} -> "
+                f"{'DIVERGE' if fila['diverge'] else ''} llegadas={fila['llegadas']} "
+                f"extra={fila['extra']:.2f}"
+            )
 
 
 if __name__ == "__main__":

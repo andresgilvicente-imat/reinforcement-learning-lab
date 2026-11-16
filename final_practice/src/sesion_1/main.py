@@ -36,12 +36,15 @@ from pathlib import Path
 
 import numpy as np
 
-from agente import AgenteLineal
-from env import ACTION_NAMES, NavigationEnv
-from evaluacion import evalua, posiciones_aleatorias
-from q_learning import q_learning
-from representacion import TileCoder
-from sarsa import sarsa
+from final_practice.src.sesion_1.agente import AgenteLineal
+from final_practice.src.sesion_1.env import ACTION_NAMES, NavigationEnv
+from final_practice.src.sesion_1.evaluacion import (
+    evalua,
+    posiciones_aleatorias,
+)
+from final_practice.src.sesion_1.q_learning import q_learning
+from final_practice.src.sesion_1.representacion import TileCoder
+from final_practice.src.sesion_1.sarsa import sarsa
 
 # --- Hiperparámetros por defecto -------------------------------------------
 # Episodios máximos de un agente de la leaderboard
@@ -71,7 +74,10 @@ def build_parser():
         help="Algoritmo que se entrena.",
     )
     parser.add_argument(
-        "--alpha", type=float, required=True, help="Tamaño de paso (obligatorio)."
+        "--alpha",
+        type=float,
+        required=True,
+        help="Tamaño de paso (obligatorio).",
     )
     parser.add_argument(
         "--episodios",
@@ -91,13 +97,19 @@ def build_parser():
         help="Tiles por dimensión en cada tiling.",
     )
     parser.add_argument(
-        "--num_tilings", type=int, default=NUM_TILINGS, help="Número de tilings."
+        "--num_tilings",
+        type=int,
+        default=NUM_TILINGS,
+        help="Número de tilings.",
     )
     parser.add_argument(
         "--q0", type=float, default=Q0, help="Valor inicial de q̂(s, a, w)."
     )
     parser.add_argument(
-        "--seed", type=int, default=SEED, help="Semilla de todo el entrenamiento."
+        "--seed",
+        type=int,
+        default=SEED,
+        help="Semilla de todo el entrenamiento.",
     )
     parser.add_argument(
         "--evalua_cada",
@@ -112,7 +124,11 @@ def build_parser():
         "--mapa", action="store_true", help="max_a q̂ y política greedy."
     )
     parser.add_argument(
-        "--render", type=int, default=0, metavar="N", help="Episodios a visualizar."
+        "--render",
+        type=int,
+        default=0,
+        metavar="N",
+        help="Episodios a visualizar.",
     )
     parser.add_argument(
         "--guarda",
@@ -159,7 +175,9 @@ def entrena_uno(nombre, args):
         f"epsilon final {historial['epsilons'][-1]:.3f}"
     )
     if historial["validacion"]:
-        print("Validación de la política greedy (episodios: éxito, pasos medios)")
+        print(
+            "Validación de la política greedy (episodios: éxito, pasos medios)"
+        )
         for episodios, tasa, pasos in historial["validacion"]:
             print(f"  {episodios:6d}: {tasa:6.1%}  {pasos:6.1f}")
     return agente, historial
@@ -192,7 +210,9 @@ def dibuja_graficas(historiales):
         axes[1, 0].plot(h["epsilons"], label=nombre)
         if h["validacion"]:
             val = np.array(h["validacion"], dtype=float)
-            axes[1, 1].plot(val[:, 0], val[:, 1], "o-", label=f"{nombre}: éxito")
+            axes[1, 1].plot(
+                val[:, 0], val[:, 1], "o-", label=f"{nombre}: éxito"
+            )
     axes[0, 0].set_title(f"Retorno (media móvil de {VENTANA})")
     axes[0, 1].set_title(f"Éxito en entrenamiento (media móvil de {VENTANA})")
     axes[1, 0].set_title("Epsilon")
@@ -206,7 +226,14 @@ def dibuja_graficas(historiales):
 def dibuja_mapa(nombre, agente, resolucion=0.1):
     import matplotlib.pyplot as plt
 
-    from env import AGENT_STEP, HEIGHT, WIDTH, draw_environment, in_target, is_collision
+    from final_practice.src.sesion_1.env import (
+        AGENT_STEP,
+        HEIGHT,
+        WIDTH,
+        draw_environment,
+        in_target,
+        is_collision,
+    )
 
     xs = np.arange(resolucion / 2, WIDTH, resolucion)
     ys = np.arange(resolucion / 2, HEIGHT, resolucion)
@@ -217,7 +244,9 @@ def dibuja_mapa(nombre, agente, resolucion=0.1):
                 valor[i, j] = agente.q((x, y)).max()
 
     fig, ax = plt.subplots(figsize=(7, 6))
-    im = ax.imshow(valor, origin="lower", extent=(0, WIDTH, 0, HEIGHT), cmap="viridis")
+    im = ax.imshow(
+        valor, origin="lower", extent=(0, WIDTH, 0, HEIGHT), cmap="viridis"
+    )
     fig.colorbar(im, ax=ax, label="max_a q̂(s, a, w)")
     draw_environment(ax)
     flechas = np.arange(0.5, WIDTH, 0.5)
@@ -226,7 +255,9 @@ def dibuja_mapa(nombre, agente, resolucion=0.1):
         for y in flechas:
             if not is_collision(x, y) and not in_target(x, y):
                 u, v = dx[agente.accion_greedy((x, y))]
-                ax.arrow(x, y, u * AGENT_STEP, v * AGENT_STEP, head_width=0.08)
+                ax.arrow(
+                    x, y, u * AGENT_STEP, v * AGENT_STEP, head_width=0.08
+                )
     ax.set_title(f"{nombre}: valor y política greedy")
 
 
@@ -243,7 +274,9 @@ def visualiza(agente, n):
             if terminated or truncated:
                 break
         final = (
-            "objetivo" if env.target else "choque" if env.collision else "sin llegar"
+            "objetivo"
+            if env.target
+            else "choque" if env.collision else "sin llegar"
         )
         x, y = posicion
         print(f"Desde ({x:.2f}, {y:.2f}): {env.steps} pasos, {final}")
@@ -255,7 +288,9 @@ def main():
     args = parser.parse_args()
     if args.guarda and args.grupo == "sin_grupo":
         parser.error("con --guarda hay que indicar el grupo: --grupo G7")
-    nombres = list(ALGORITMOS) if args.algoritmo == "ambos" else [args.algoritmo]
+    nombres = (
+        list(ALGORITMOS) if args.algoritmo == "ambos" else [args.algoritmo]
+    )
 
     agentes, historiales = {}, {}
     for nombre in nombres:

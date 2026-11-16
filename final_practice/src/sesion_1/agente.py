@@ -17,7 +17,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from representacion import TileCoder
+from final_practice.src.sesion_1.representacion import TileCoder
 
 
 class AgenteLineal:

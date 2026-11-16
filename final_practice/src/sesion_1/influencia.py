@@ -23,8 +23,8 @@ import argparse
 
 import numpy as np
 
-from env import HEIGHT, WIDTH, draw_environment
-from representacion import DISPLACEMENT, TileCoder
+from final_practice.src.sesion_1.env import HEIGHT, WIDTH, draw_environment
+from final_practice.src.sesion_1.representacion import DISPLACEMENT, TileCoder
 
 DESPLAZAMIENTOS = {"asimetrico": DISPLACEMENT, "uniforme": (1, 1)}
 
@@ -67,7 +67,9 @@ def dibuja(coder, punto, ruta=None):
             )
         )
     ax_tiles.plot(*punto, "o", color="orange", markersize=8)
-    ax_tiles.set_title(f"Tiles activos en {punto} ({coder.num_tilings} tilings)")
+    ax_tiles.set_title(
+        f"Tiles activos en {punto} ({coder.num_tilings} tilings)"
+    )
 
     im = ax_infl.imshow(
         fraccion,
@@ -117,7 +119,9 @@ def main():
         num_tilings=args.num_tilings,
         displacement=DESPLAZAMIENTOS[args.desplazamiento],
     )
-    print(f"{coder}: cada tile mide {coder.tile_width:g} x {coder.tile_height:g} m")
+    print(
+        f"{coder}: cada tile mide {coder.tile_width:g} x {coder.tile_height:g} m"
+    )
     dibuja(coder, tuple(args.punto), args.guarda)
 
 

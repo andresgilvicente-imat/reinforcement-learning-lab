@@ -27,7 +27,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from env import HEIGHT, WIDTH
+from final_practice.src.sesion_1.env import HEIGHT, WIDTH
 
 # Desplazamiento de cada tiling, en fracciones de tile (Sutton y Barto, §9.5.4)
 DISPLACEMENT = (1, 3)
@@ -58,7 +58,9 @@ class TileCoder:
         self.num_tilings = int(num_tilings)
         self.width, self.height = (float(d) for d in dims)
         if self.nx < 1 or self.ny < 1 or self.num_tilings < 1:
-            raise ValueError("n_tiles y num_tilings deben ser enteros positivos.")
+            raise ValueError(
+                "n_tiles y num_tilings deben ser enteros positivos."
+            )
         self.tile_width = self.width / self.nx
         self.tile_height = self.height / self.ny
         # Al desplazar, cada tiling necesita un tile más por dimensión.

@@ -1,4 +1,6 @@
 numpy
 gymnasium
 pygame
+pytest
 matplotlib
+stable-baselines3
