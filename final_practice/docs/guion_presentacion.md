@@ -36,21 +36,27 @@ Generado por `docs/slides/build_slides.py` (las mismas frases están en las nota
 
 ## 1 · Portada (0:10)
 
-> Somos el grupo G1. Os contamos cómo hemos enseñado a un robot a coger y entregar objetos en un almacén usando aprendizaje por refuerzo.
+> Buenas somos ... , y os vamos a explicar el como hemos orientado nuestras sesiones, donde acabamos enseñando al robor a coger y entregar objetos en un almacen, pero que realmente puede ser escalable a más cosas. (dar ejemplos)
 
 ## 2 · Dos sesiones, un mismo robot (0:20)
 
-> El proyecto tuvo dos partes. En la sesión 1 el robot solo tenía que llegar a una zona sin chocar: era el calentamiento, con métodos lineales. En la sesión 2 tiene que coger un objeto y entregarlo, en tres niveles de dificultad, y ahí usamos una red neuronal. Lo que aprendimos en la primera es lo que nos hizo funcionar la segunda.
+> El proyecto se dividia en 2 partes. En la priemra simplemente teniamos que llegar a una zona sin chocarnos, con métodos lineales. Y luego en la sesión 2 tenemos que coger un objeto y llevalo a la zona, con distintos niveles, y ahi usamos redes neuronales.
 
 ## 3 · Aprender de cada paso: Sarsa y Q-learning (0:25)
+
+> Explicar aqui la diferencia entre sarsa y q learning o algo asi
 
 > Los dos algoritmos corrigen su estimación Q en cada paso. Alfa es cuánto corregimos, gamma cuánto pesa el futuro y r la recompensa. La única diferencia es este término: Sarsa mira la acción que de verdad va a tomar; Q-learning, la mejor posible. Y épsilon es la probabilidad de explorar al azar.
 
 ## 4 · Qué ve el agente: rejillas superpuestas (tile coding) (0:15)
 
+> Explicar un poco y tal, y ns si tenemos que explicar lo nuestro
+
 > Como la posición es continua, partimos el plano en casillas y superponemos varias rejillas desplazadas. Cada posición activa una casilla por rejilla, y posiciones cercanas comparten lo aprendido. Es una aproximación lineal.
 
 ## 5 · La clave: una pista en cada paso (reward shaping) (0:25)
+
+> Explicar
 
 > Con solo premio al final y −1 por paso, Q-learning divergía en 30 de 180 configuraciones. Le añadimos una pista: Φ es menos la distancia que falta hasta la meta. Si un paso me acerca, gano; si me aleja, pierdo. Como es una diferencia de potenciales, a lo largo del episodio se cancela y no cambia cuál es la mejor política: solo ayuda a encontrarla antes.
 
