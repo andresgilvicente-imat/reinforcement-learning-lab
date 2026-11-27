@@ -1,0 +1,44 @@
+{
+  "episodios": 384,
+  "exitos": 381,
+  "tasa_exito": 0.9921875,
+  "ic95_exito_wilson": [
+    0.9772854879797644,
+    0.9973395589385846
+  ],
+  "ic95_choque_wilson": [
+    8.58770767829464e-19,
+    0.009904714241677031
+  ],
+  "tasa_choque": 0.0,
+  "tasa_entrega_fallida": 0.0,
+  "tasa_truncamiento": 0.0078125,
+  "tasa_corte": 0.0,
+  "pasos_dqn_media_global": 169.91145833333334,
+  "pasos_dqn_mediana_global": 13.0,
+  "pasos_minimos_media_exitos": 12.535433070866143,
+  "pasos_minimos_mediana_exitos": 11.0,
+  "pasos_dqn_media_exitos": 13.769028871391075,
+  "pasos_dqn_mediana_exitos": 13.0,
+  "exceso_media": 1.2335958005249343,
+  "exceso_mediana": 1.0,
+  "exceso_de": 2.2426373989768056,
+  "exceso_maximo": 15,
+  "exceso_percentiles": {
+    "5": 0.0,
+    "25": 0.0,
+    "50": 1.0,
+    "75": 1.0,
+    "90": 3.0,
+    "95": 5.0,
+    "99": 12.0
+  },
+  "trayectorias_optimas": 177,
+  "tasa_optimas_exitos": 0.4645669291338583,
+  "tasa_optimas_global": 0.4609375,
+  "eficiencia_media_exitos": 0.9051302626523112,
+  "eficiencia_global": 0.8980589324753402,
+  "tasa_recogida": 0.9921875,
+  "pasos_media_recogida_exitos": 13.769028871391075,
+  "pasos_media_transporte_exitos": null
+}

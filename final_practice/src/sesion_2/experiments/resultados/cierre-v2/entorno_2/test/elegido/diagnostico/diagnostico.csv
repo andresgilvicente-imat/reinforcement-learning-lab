@@ -1,0 +1,30 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+92315471815441907717,ciclo_movimiento,[],,3,1,2,"['abajo', 'arriba']","[(0.47161462934051607, 7.2056949088355875), (0.47161462934051607, 6.9556949088355875)]",False,False,,,truncamiento,True,20000,50
+92315471815441907816,entrega_fuera_de_zona,[],entrega_fallida,51,,,[],[],False,True,"(7.220792338143924, 8.99194811035272)",True,entrega_fallida,True,51,51
+92315471815441907822,entrega_fuera_de_zona,[],entrega_fallida,37,,,[],[],False,True,"(7.197256784500414, 8.990642636055755)",True,entrega_fallida,True,37,37
+92315471815441907833,recogida_fuera_de_alcance,[],,2,1,1,['coger'],"[(4.6724230107968685, 2.8912349696335906)]",False,False,,,truncamiento,True,20000,28
+92315471815441907871,recogida_fuera_de_alcance,[],,3,2,1,['coger'],"[(8.18414833963108, 0.775305890134905)]",False,False,,,truncamiento,True,20000,40
+92315471815441907899,entrega_fuera_de_zona,[],entrega_fallida,38,,,[],[],False,True,"(2.9524037297385752, 8.997233452222769)",True,entrega_fallida,True,38,36
+92315471815441907962,entrega_fuera_de_zona,[],entrega_fallida,24,,,[],[],False,True,"(7.19320503268959, 8.993262287124768)",True,entrega_fallida,True,24,24
+92315471815441908038,entrega_fuera_de_zona,[],entrega_fallida,30,,,[],[],False,True,"(2.934790403561735, 8.990778326850648)",True,entrega_fallida,True,30,28
+92315471815441908083,recogida_fuera_de_alcance,[],,2,1,1,['coger'],"[(4.690126035627944, 4.296180901455468)]",False,False,,,truncamiento,True,20000,36
+92315471815441908123,entrega_fuera_de_zona,[],entrega_fallida,35,,,[],[],False,True,"(2.94994369998516, 8.991774202460995)",True,entrega_fallida,True,35,35
+92315471815441908214,entrega_fuera_de_zona,[],entrega_fallida,31,,,[],[],False,True,"(7.212934863038207, 8.994905333361435)",True,entrega_fallida,True,31,30
+92315471815441908226,entrega_fuera_de_zona,[],entrega_fallida,35,,,[],[],False,True,"(2.965528838122458, 8.999496164351578)",True,entrega_fallida,True,35,32
+92315471815441908230,entrega_fuera_de_zona,[],entrega_fallida,29,,,[],[],False,True,"(7.254817463684816, 8.993873015050326)",True,entrega_fallida,True,29,30
+92315471815441908231,ciclo_movimiento,[],,7,5,2,"['abajo', 'arriba']","[(0.4828948208055586, 7.145418363551162), (0.4828948208055586, 6.895418363551162)]",False,False,,,truncamiento,True,20000,54
+92315471815441908234,ciclo_movimiento,[],,2,0,2,"['izquierda', 'derecha']","[(2.207755727819563, 9.450006315533422), (1.957755727819563, 9.450006315533422)]",False,False,,,truncamiento,True,20000,51
+92315471815441908237,entrega_fuera_de_zona,[],entrega_fallida,27,,,[],[],False,True,"(2.944518660005462, 8.988312034187757)",True,entrega_fallida,True,27,27
+92315471815441908259,entrega_fuera_de_zona,[],entrega_fallida,44,,,[],[],False,True,"(2.9598359315647627, 8.987399935953057)",True,entrega_fallida,True,44,40
+92315471815441908266,soltar_sin_carga,['recogida_disponible_no_ejecutada'],,3,2,1,['soltar'],"[(4.368616577224833, 1.7674334977245378)]",True,False,,,truncamiento,True,20000,33
+92315471815441908304,entrega_fuera_de_zona,[],entrega_fallida,40,,,[],[],False,True,"(2.9564372775466556, 8.991658879900413)",True,entrega_fallida,True,40,38
+92315471815441908339,entrega_fuera_de_zona,[],entrega_fallida,43,,,[],[],False,True,"(7.2396114455210965, 8.99866529461142)",True,entrega_fallida,True,43,43
+92315471815441908345,soltar_sin_carga,[],,1,0,1,['soltar'],"[(4.562586093985855, 0.6741451978017804)]",False,False,,,truncamiento,True,20000,36
+92315471815441908408,ciclo_movimiento,[],,4,2,2,"['arriba', 'abajo']","[(0.4219274458172887, 8.753431029412745), (0.4219274458172887, 9.003431029412745)]",False,False,,,truncamiento,True,20000,52
+92315471815441908465,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(4.6413216423991175, 6.0361548751002)]",False,False,,,truncamiento,True,20000,41
+92315471815441908500,entrega_fuera_de_zona,[],entrega_fallida,28,,,[],[],False,True,"(7.246244581230185, 8.996110415803372)",True,entrega_fallida,True,28,29
+92315471815441908564,entrega_fuera_de_zona,[],entrega_fallida,43,,,[],[],False,True,"(2.970524469549125, 8.994218434699247)",True,entrega_fallida,True,43,43
+92315471815441908583,entrega_fuera_de_zona,[],entrega_fallida,49,,,[],[],False,True,"(2.906469234526391, 8.999518019525484)",True,entrega_fallida,True,49,49
+92315471815441908625,entrega_fuera_de_zona,[],entrega_fallida,46,,,[],[],False,True,"(2.9848375966427376, 8.99868699782844)",True,entrega_fallida,True,46,46
+92315471815441908660,soltar_sin_carga,['recogida_disponible_no_ejecutada'],,2,1,1,['soltar'],"[(4.367280226316828, 1.6944931647120325)]",True,False,,,truncamiento,True,20000,33
+92315471815441908673,entrega_fuera_de_zona,[],entrega_fallida,32,,,[],[],False,True,"(2.944780589852986, 8.988240293157288)",True,entrega_fallida,True,32,32

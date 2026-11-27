@@ -1,0 +1,9 @@
+{
+  "segundos": 38.73636028999999,
+  "interacciones": 120000,
+  "episodios_ejecucion": 3728,
+  "actualizaciones": 29750,
+  "dispositivo": "cpu",
+  "epsilon_final": 0.03,
+  "ultimo_checkpoint": "dqn_120000_steps"
+}

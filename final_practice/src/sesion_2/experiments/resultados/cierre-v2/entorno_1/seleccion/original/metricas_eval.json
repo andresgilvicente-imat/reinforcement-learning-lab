@@ -1,0 +1,23 @@
+{
+  "entorno": 1,
+  "conjunto": "seleccion",
+  "seed_eval": 19039113,
+  "limite_auxiliar": 256,
+  "modelo": "/home/jorge/ICAI/RL_LABS/reinforcement-learning-lab/final_practice/src/sesion_2/experiments/resultados/entorno_1/shaping-n3-lineal_seed_42/mejor_modelo.zip",
+  "episodios": 512,
+  "tasa_exito": 0.98828125,
+  "tasa_choque": 0.0,
+  "tasa_entrega_fallida": 0.0,
+  "tasa_truncamiento": 0.0,
+  "tasa_corte_evaluacion": 0.01171875,
+  "tasa_recogida": 0.98828125,
+  "tasa_recogidas_entregadas": null,
+  "pasos_hasta_recogida": 13.302371541501977,
+  "pasos_desde_recogida": null,
+  "pasos_medios": 16.146484375,
+  "desv_pasos": 27.109298943404657,
+  "pasos_medios_exitos": 13.302371541501977,
+  "desv_pasos_exitos": 7.30541208688395,
+  "retorno_medio": 10.98962731026805,
+  "fraccion_sin_efecto": 0.0
+}

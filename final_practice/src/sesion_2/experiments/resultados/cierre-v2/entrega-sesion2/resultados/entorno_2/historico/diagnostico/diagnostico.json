@@ -1,0 +1,232 @@
+{
+  "episodios": 384,
+  "fallos": 9,
+  "coincidencias": 9,
+  "por_categoria": {
+    "entrega_fuera_de_zona": 6,
+    "ciclo_movimiento": 2,
+    "soltar_sin_carga": 1
+  },
+  "casos": [
+    {
+      "seed": 36893506366670372935,
+      "categoria": "entrega_fuera_de_zona",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "entrega_fallida",
+      "pasos_simulados": 33,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": true,
+      "posicion_entrega_fallida": [
+        7.237264185840363,
+        8.993671968437134
+      ],
+      "arriba_permite_entrega": true,
+      "evento_registrado": "entrega_fallida",
+      "coincide": true,
+      "pasos_dqn": 33,
+      "pasos_minimos": 33
+    },
+    {
+      "seed": 36893506366670372937,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 8,
+      "inicio_ciclo_indice_0": 6,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          0.4469851122550051,
+          7.83513152299359
+        ],
+        [
+          0.4469851122550051,
+          7.58513152299359
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 56
+    },
+    {
+      "seed": 36893506366670372997,
+      "categoria": "entrega_fuera_de_zona",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "entrega_fallida",
+      "pasos_simulados": 37,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": true,
+      "posicion_entrega_fallida": [
+        7.1725376559347795,
+        8.999637785875866
+      ],
+      "arriba_permite_entrega": true,
+      "evento_registrado": "entrega_fallida",
+      "coincide": true,
+      "pasos_dqn": 37,
+      "pasos_minimos": 37
+    },
+    {
+      "seed": 36893506366670373015,
+      "categoria": "entrega_fuera_de_zona",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "entrega_fallida",
+      "pasos_simulados": 30,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": true,
+      "posicion_entrega_fallida": [
+        7.2578509917162055,
+        8.99878173636651
+      ],
+      "arriba_permite_entrega": true,
+      "evento_registrado": "entrega_fallida",
+      "coincide": true,
+      "pasos_dqn": 30,
+      "pasos_minimos": 31
+    },
+    {
+      "seed": 36893506366670373049,
+      "categoria": "entrega_fuera_de_zona",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "entrega_fallida",
+      "pasos_simulados": 41,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": true,
+      "posicion_entrega_fallida": [
+        7.232514370294066,
+        8.996164817875636
+      ],
+      "arriba_permite_entrega": true,
+      "evento_registrado": "entrega_fallida",
+      "coincide": true,
+      "pasos_dqn": 41,
+      "pasos_minimos": 41
+    },
+    {
+      "seed": 36893506366670373058,
+      "categoria": "entrega_fuera_de_zona",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "entrega_fallida",
+      "pasos_simulados": 48,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": true,
+      "posicion_entrega_fallida": [
+        7.280278348241321,
+        8.997349274187226
+      ],
+      "arriba_permite_entrega": true,
+      "evento_registrado": "entrega_fallida",
+      "coincide": true,
+      "pasos_dqn": 48,
+      "pasos_minimos": 37
+    },
+    {
+      "seed": 36893506366670373144,
+      "categoria": "entrega_fuera_de_zona",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "entrega_fallida",
+      "pasos_simulados": 43,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": true,
+      "posicion_entrega_fallida": [
+        2.921325393476794,
+        8.990970481058264
+      ],
+      "arriba_permite_entrega": true,
+      "evento_registrado": "entrega_fallida",
+      "coincide": true,
+      "pasos_dqn": 43,
+      "pasos_minimos": 41
+    },
+    {
+      "seed": 36893506366670373205,
+      "categoria": "soltar_sin_carga",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 2,
+      "inicio_ciclo_indice_0": 1,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "soltar"
+      ],
+      "posiciones_ciclo": [
+        [
+          4.0691599135192105,
+          0.6495690989391107
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 36
+    },
+    {
+      "seed": 36893506366670373225,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 8,
+      "inicio_ciclo_indice_0": 6,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "derecha",
+        "izquierda"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.311971498764027,
+          9.548554945287
+        ],
+        [
+          2.561971498764027,
+          9.548554945287
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 55
+    }
+  ]
+}

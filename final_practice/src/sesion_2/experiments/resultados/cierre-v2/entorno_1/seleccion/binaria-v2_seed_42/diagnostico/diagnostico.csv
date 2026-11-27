@@ -1,0 +1,4 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+73868748662518054930,recogida_fuera_de_alcance,[],,8,7,1,['coger'],"[(7.835900274269421, 6.377723135630674)]",False,False,,,corte,True,256,16
+73868748662518055070,recogida_fuera_de_alcance,[],,4,3,1,['coger'],"[(7.916884147846192, 6.3833596717253)]",False,False,,,corte,True,256,12
+73868748662518055346,recogida_fuera_de_alcance,[],,13,12,1,['coger'],"[(7.962956740794964, 6.403772245674778)]",False,False,,,corte,True,256,23

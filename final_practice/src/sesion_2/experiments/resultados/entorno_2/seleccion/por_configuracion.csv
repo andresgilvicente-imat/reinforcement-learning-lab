@@ -1,0 +1,4 @@
+run_id,semillas,tasa_exito,desv_tasa_exito,pasos_medios_exitos,tasa_choque
+valor-n3-lineal,2,0.9624999999999999,0.012500000000000011,48.70571862348178,0.0
+shaping-n3-lineal,2,0.684375,0.309375,54.68066037735849,0.0
+shaping-n5-lineal,2,0.0,0.0,,0.0

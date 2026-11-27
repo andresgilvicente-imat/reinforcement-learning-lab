@@ -1,0 +1,955 @@
+{
+  "episodios": 512,
+  "fallos": 32,
+  "coincidencias": 32,
+  "por_categoria": {
+    "ciclo_movimiento": 28,
+    "otros": 4
+  },
+  "casos": [
+    {
+      "seed": 73868748662518054920,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 10,
+      "inicio_ciclo_indice_0": 8,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.75860151347905,
+          3.411754941410493
+        ],
+        [
+          8.75860151347905,
+          3.661754941410493
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 39
+    },
+    {
+      "seed": 73868748662518054963,
+      "categoria": "otros",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "choque",
+      "pasos_simulados": 3,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "choque",
+      "coincide": true,
+      "pasos_dqn": 3,
+      "pasos_minimos": 38
+    },
+    {
+      "seed": 73868748662518054965,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 10,
+      "inicio_ciclo_indice_0": 8,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.636890746856153,
+          3.2619135887666193
+        ],
+        [
+          8.636890746856153,
+          3.5119135887666193
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 38
+    },
+    {
+      "seed": 73868748662518054969,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 2,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          0.20986247162711963,
+          3.1597699542303417
+        ],
+        [
+          0.20986247162711963,
+          2.9097699542303417
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 36
+    },
+    {
+      "seed": 73868748662518055001,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 14,
+      "inicio_ciclo_indice_0": 12,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.783107529256204,
+          3.403383110546427
+        ],
+        [
+          8.783107529256204,
+          3.653383110546427
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 43
+    },
+    {
+      "seed": 73868748662518055006,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 2,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "derecha",
+        "izquierda"
+      ],
+      "posiciones_ciclo": [
+        [
+          4.342306223640773,
+          0.353095252915286
+        ],
+        [
+          4.592306223640773,
+          0.353095252915286
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 37
+    },
+    {
+      "seed": 73868748662518055018,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 13,
+      "inicio_ciclo_indice_0": 11,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.786269927160928,
+          3.414358892181948
+        ],
+        [
+          8.786269927160928,
+          3.664358892181948
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 42
+    },
+    {
+      "seed": 73868748662518055019,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 7,
+      "inicio_ciclo_indice_0": 5,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.795396649534698,
+          3.4966984911619354
+        ],
+        [
+          8.795396649534698,
+          3.7466984911619354
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 36
+    },
+    {
+      "seed": 73868748662518055069,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 4,
+      "inicio_ciclo_indice_0": 2,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          5.57730833650655,
+          0.8890343047576612
+        ],
+        [
+          5.57730833650655,
+          1.1390343047576612
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 36
+    },
+    {
+      "seed": 73868748662518055097,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 13,
+      "inicio_ciclo_indice_0": 11,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.68025726674773,
+          3.317188270600032
+        ],
+        [
+          8.68025726674773,
+          3.567188270600032
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 41
+    },
+    {
+      "seed": 73868748662518055109,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 12,
+      "inicio_ciclo_indice_0": 10,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.0430945770515927,
+          6.5976794993097645
+        ],
+        [
+          2.0430945770515927,
+          6.3476794993097645
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 50
+    },
+    {
+      "seed": 73868748662518055116,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 14,
+      "inicio_ciclo_indice_0": 12,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.715591178291183,
+          3.3219408191459348
+        ],
+        [
+          8.715591178291183,
+          3.5719408191459348
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 42
+    },
+    {
+      "seed": 73868748662518055123,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 7,
+      "inicio_ciclo_indice_0": 5,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "derecha",
+        "izquierda"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.806576952879453,
+          2.0958676231705407
+        ],
+        [
+          3.056576952879453,
+          2.0958676231705407
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 32
+    },
+    {
+      "seed": 73868748662518055137,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 3,
+      "inicio_ciclo_indice_0": 1,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "derecha",
+        "izquierda"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.8594373402966404,
+          2.1159490572689363
+        ],
+        [
+          3.1094373402966404,
+          2.1159490572689363
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 30
+    },
+    {
+      "seed": 73868748662518055163,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 3,
+      "inicio_ciclo_indice_0": 1,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.0105726158393664,
+          6.623720058920795
+        ],
+        [
+          2.0105726158393664,
+          6.373720058920795
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 41
+    },
+    {
+      "seed": 73868748662518055170,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 2,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "izquierda",
+        "derecha"
+      ],
+      "posiciones_ciclo": [
+        [
+          3.014796259886464,
+          2.1704229167127744
+        ],
+        [
+          2.764796259886464,
+          2.1704229167127744
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 31
+    },
+    {
+      "seed": 73868748662518055178,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 6,
+      "inicio_ciclo_indice_0": 4,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.76442629073929,
+          3.477462508129189
+        ],
+        [
+          8.76442629073929,
+          3.727462508129189
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 35
+    },
+    {
+      "seed": 73868748662518055185,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 16,
+      "inicio_ciclo_indice_0": 14,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.689549793945764,
+          3.30826061527858
+        ],
+        [
+          8.689549793945764,
+          3.55826061527858
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 44
+    },
+    {
+      "seed": 73868748662518055191,
+      "categoria": "otros",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "choque",
+      "pasos_simulados": 12,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "choque",
+      "coincide": true,
+      "pasos_dqn": 12,
+      "pasos_minimos": 50
+    },
+    {
+      "seed": 73868748662518055217,
+      "categoria": "otros",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "choque",
+      "pasos_simulados": 2,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "choque",
+      "coincide": true,
+      "pasos_dqn": 2,
+      "pasos_minimos": 38
+    },
+    {
+      "seed": 73868748662518055229,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 4,
+      "inicio_ciclo_indice_0": 2,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.78718537829382,
+          3.639877738780955
+        ],
+        [
+          8.78718537829382,
+          3.389877738780955
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 32
+    },
+    {
+      "seed": 73868748662518055270,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 13,
+      "inicio_ciclo_indice_0": 11,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.714786533623537,
+          3.375741744212518
+        ],
+        [
+          8.714786533623537,
+          3.625741744212518
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 41
+    },
+    {
+      "seed": 73868748662518055295,
+      "categoria": "otros",
+      "etiquetas": [],
+      "evento_terminal_reproducido": "choque",
+      "pasos_simulados": 3,
+      "inicio_ciclo_indice_0": null,
+      "periodo": null,
+      "acciones_ciclo": [],
+      "posiciones_ciclo": [],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "choque",
+      "coincide": true,
+      "pasos_dqn": 3,
+      "pasos_minimos": 39
+    },
+    {
+      "seed": 73868748662518055306,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 12,
+      "inicio_ciclo_indice_0": 10,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.791795793287971,
+          3.457938045890833
+        ],
+        [
+          8.791795793287971,
+          3.707938045890833
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 41
+    },
+    {
+      "seed": 73868748662518055319,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 20,
+      "inicio_ciclo_indice_0": 18,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          0.2102149018508005,
+          3.2928665937707065
+        ],
+        [
+          0.2102149018508005,
+          3.0428665937707065
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 51
+    },
+    {
+      "seed": 73868748662518055334,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 11,
+      "inicio_ciclo_indice_0": 9,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.718800866461473,
+          3.3768541014104567
+        ],
+        [
+          8.718800866461473,
+          3.6268541014104567
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 39
+    },
+    {
+      "seed": 73868748662518055341,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 6,
+      "inicio_ciclo_indice_0": 4,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          5.800489342890803,
+          2.1619935895894784
+        ],
+        [
+          5.800489342890803,
+          1.9119935895894784
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 33
+    },
+    {
+      "seed": 73868748662518055348,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 12,
+      "inicio_ciclo_indice_0": 10,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.725440350032473,
+          3.3739636477859305
+        ],
+        [
+          8.725440350032473,
+          3.6239636477859305
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 40
+    },
+    {
+      "seed": 73868748662518055352,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 2,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.0634822133653006,
+          6.603702780331146
+        ],
+        [
+          2.0634822133653006,
+          6.353702780331146
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 38
+    },
+    {
+      "seed": 73868748662518055377,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 19,
+      "inicio_ciclo_indice_0": 17,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          1.8860614286935231,
+          6.5751826647119405
+        ],
+        [
+          1.8860614286935231,
+          6.3251826647119405
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 52
+    },
+    {
+      "seed": 73868748662518055400,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 8,
+      "inicio_ciclo_indice_0": 6,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          8.718558063522202,
+          3.390887836922995
+        ],
+        [
+          8.718558063522202,
+          3.640887836922995
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 36
+    },
+    {
+      "seed": 73868748662518055417,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 13,
+      "inicio_ciclo_indice_0": 11,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "abajo",
+        "arriba"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.164695401500423,
+          6.58310124181194
+        ],
+        [
+          2.164695401500423,
+          6.33310124181194
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 49
+    }
+  ]
+}

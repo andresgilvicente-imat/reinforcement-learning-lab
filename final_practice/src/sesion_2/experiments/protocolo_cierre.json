@@ -1,0 +1,16 @@
+{
+  "id": "cierre-v2",
+  "historico": {"raiz": 4242, "episodios": 384, "uso": "diagnostico"},
+  "validacion": {"raiz": 19032627, "episodios": 96, "limite": 256},
+  "seleccion": {"raiz": 19039113, "episodios": 512, "limite": 256},
+  "test": {"raiz": 19034242, "episodios": 1000, "limite": 20000},
+  "criterio_checkpoint": ["max exito", "min choques", "min entregas fallidas", "min pasos en exitos"],
+  "criterio_seleccion": ["max exito", "min choques", "min entregas fallidas", "min exceso medio de pasos en exitos"],
+  "promocion": "La media de las dos semillas candidatas y la mejor semilla deben mejorar lexicograficamente al modelo original seleccionado. En empate se conserva el original.",
+  "niveles": {
+    "1": {"modelo_original": "entorno_1/shaping-n3-lineal_seed_42/mejor_modelo.zip", "presupuesto": 240000, "validar_cada": 30000, "semillas": [42, 17], "inicio": "desde_cero"},
+    "2": {"modelo_original": "entorno_2/valor-n3-lineal_seed_42/mejor_modelo.zip", "presupuesto": 320000, "validar_cada": 40000, "semillas": [42, 17], "inicio": "desde_cero"},
+    "3": {"modelo_original": "entorno_3/transfer-valor-n3-lr2_seed_17/mejor_modelo.zip", "presupuesto": 400000, "validar_cada": 40000, "semillas": [42, 17], "inicio": "transferencia_desde_E2_original_con_columnas_nuevas_a_cero"}
+  },
+  "regla_test": "Congelar con SHA-256 los tres modelos y sus configuraciones antes de generar el banco nuevo. Evaluar original y definitivo con semillas emparejadas y conservar las decisiones."
+}

@@ -1,0 +1,21 @@
+{
+  "interacciones": 400000,
+  "actualizaciones": 199500,
+  "epsilon": 0.03,
+  "episodios": 96,
+  "tasa_exito": 0.9895833333333334,
+  "tasa_choque": 0.0,
+  "tasa_entrega_fallida": 0.0,
+  "tasa_truncamiento": 0.0,
+  "tasa_corte_evaluacion": 0.010416666666666666,
+  "tasa_recogida": 0.9895833333333334,
+  "tasa_recogidas_entregadas": 1.0,
+  "pasos_hasta_recogida": 16.4,
+  "pasos_desde_recogida": 23.094736842105263,
+  "pasos_medios": 41.75,
+  "desv_pasos": 23.815261213488014,
+  "pasos_medios_exitos": 39.49473684210526,
+  "desv_pasos_exitos": 9.211975825791036,
+  "retorno_medio": -0.9288736964645485,
+  "fraccion_sin_efecto": 0.0
+}

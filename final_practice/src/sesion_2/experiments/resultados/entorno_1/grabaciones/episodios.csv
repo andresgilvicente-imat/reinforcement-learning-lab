@@ -1,0 +1,3 @@
+seed,retorno,pasos,evento_final,exito,truncado,corte_evaluacion,recogidas,sin_efecto,paso_recogida,pasos_recogida_entrega,posicion_inicial,objetos_iniciales
+36893506366670372881,11.565206748657227,14,recogida,True,False,False,1,0,14,,"[9.309476852416992, 6.831151008605957]","[[2.0, 3.0], [5.0, 2.0], [8.0, 4.0]]"
+36893506366670372917,-1597.232802109021,20000,truncamiento,False,True,False,0,0,,,"[5.482113361358643, 1.3382277488708496]","[[2.0, 3.0], [5.0, 2.0], [8.0, 4.0]]"

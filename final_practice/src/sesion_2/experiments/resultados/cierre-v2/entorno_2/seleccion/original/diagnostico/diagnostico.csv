@@ -1,0 +1,14 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+73868748662518054956,ciclo_movimiento,[],,10,8,2,"['abajo', 'arriba']","[(0.4872424431837381, 7.058418518115904), (0.4872424431837381, 6.808418518115904)]",False,False,,,corte,True,256,55
+73868748662518055019,entrega_fuera_de_zona,[],entrega_fallida,35,,,[],[],False,True,"(7.295396649534698, 8.996698491161936)",True,entrega_fallida,True,35,36
+73868748662518055037,entrega_fuera_de_zona,[],entrega_fallida,42,,,[],[],False,True,"(2.757260410073945, 8.99982555690185)",True,entrega_fallida,True,42,42
+73868748662518055056,entrega_fuera_de_zona,[],entrega_fallida,36,,,[],[],False,True,"(7.27384614730523, 8.995322168862206)",True,entrega_fallida,True,36,37
+73868748662518055082,entrega_fuera_de_zona,[],entrega_fallida,31,,,[],[],False,True,"(7.208663116127143, 8.990664616820943)",True,entrega_fallida,True,31,31
+73868748662518055177,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(7.699497136648528, 1.239191464931415)]",False,False,,,corte,True,256,35
+73868748662518055186,ciclo_movimiento,[],,5,3,2,"['abajo', 'arriba']","[(0.445092211300122, 7.855791373498569), (0.445092211300122, 7.605791373498569)]",False,False,,,corte,True,256,53
+73868748662518055220,entrega_fuera_de_zona,[],entrega_fallida,38,,,[],[],False,True,"(2.9439466148508187, 8.99096369335458)",True,entrega_fallida,True,38,36
+73868748662518055236,ciclo_movimiento,[],,10,8,2,"['abajo', 'arriba']","[(0.4742994677893347, 7.222764665913294), (0.4742994677893347, 6.972764665913294)]",False,False,,,corte,True,256,57
+73868748662518055253,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(8.178939660100873, 0.7038682195715618)]",False,False,,,corte,True,256,39
+73868748662518055303,entrega_fuera_de_zona,[],entrega_fallida,37,,,[],[],False,True,"(2.950948708868262, 8.990294341962999)",True,entrega_fallida,True,37,35
+73868748662518055317,soltar_sin_carga,[],,1,0,1,['soltar'],"[(4.4025775298501735, 0.6057896508582841)]",False,False,,,corte,True,256,36
+73868748662518055418,entrega_fuera_de_zona,[],entrega_fallida,46,,,[],[],False,True,"(2.781526221801162, 8.996630269035997)",True,entrega_fallida,True,46,46

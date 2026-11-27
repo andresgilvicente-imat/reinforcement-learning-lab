@@ -1,0 +1,7 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+36893506366670372883,soltar_sin_carga,[],,1,0,1,['soltar'],"[(4.936223986666717, 8.859629902316776)]",False,False,,,truncamiento,True,20000,26
+36893506366670373099,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(2.674909573704052, 0.45991255095849015)]",False,False,,,truncamiento,True,20000,37
+36893506366670373108,ciclo_movimiento,[],,2,0,2,"['arriba', 'abajo']","[(5.554712584146045, 5.911365569393576), (5.554712584146045, 6.161365569393576)]",False,False,,,truncamiento,True,20000,34
+36893506366670373193,recogida_fuera_de_alcance,[],,16,15,1,['coger'],"[(1.5282849695151608, 5.079597659127632)]",False,False,,,truncamiento,True,20000,39
+36893506366670373214,ciclo_movimiento,[],,20,18,2,"['arriba', 'abajo']","[(7.683614038152328, 6.484843435007699), (7.683614038152328, 6.734843435007699)]",False,False,,,truncamiento,True,20000,44
+36893506366670373237,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(0.20987360334007904, 0.585492669558705)]",False,False,,,truncamiento,True,20000,46

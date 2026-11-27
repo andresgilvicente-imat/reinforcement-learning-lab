@@ -1,0 +1,13 @@
+# Checkpoints intermedios de entrenamiento
+/resultados/**/checkpoints/
+
+# Replay buffers
+/resultados/**/*.pkl
+/resultados/**/*.pkl.gz
+
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales
+.DS_Store

@@ -1,0 +1,11 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+73868748662518054952,ciclo_movimiento,[],,9,7,2,"['arriba', 'abajo']","[(8.234700003832597, 0.5090121621721512), (8.234700003832597, 0.7590121621721512)]",False,False,,,corte,True,256,46
+73868748662518055009,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(9.676062701513061, 9.577774517849825)]",False,False,,,corte,True,256,49
+73868748662518055049,soltar_sin_carga,[],,1,0,1,['soltar'],"[(2.0765828197974874, 0.7006023461496085)]",False,False,,,corte,True,256,38
+73868748662518055072,soltar_sin_carga,[],,2,1,1,['soltar'],"[(0.9103765669145887, 8.315833339321472)]",False,False,,,corte,True,256,41
+73868748662518055076,soltar_sin_carga,[],,2,1,1,['soltar'],"[(2.0342236981231485, 0.6395597951819412)]",False,False,,,corte,True,256,39
+73868748662518055093,ciclo_movimiento,['recogida_disponible_no_ejecutada'],,5,3,2,"['izquierda', 'derecha']","[(2.749973587057959, 4.882180033573531), (2.499973587057959, 4.882180033573531)]",True,False,,,corte,True,256,24
+73868748662518055116,ciclo_movimiento,[],,13,11,2,"['izquierda', 'derecha']","[(4.389042343429934, 4.568356659405327), (4.139042343429934, 4.568356659405327)]",False,False,,,corte,True,256,24
+73868748662518055220,ciclo_movimiento,['recogida_disponible_no_ejecutada'],,13,11,2,"['derecha', 'izquierda']","[(7.27504728306533, 4.557054712572182), (7.52504728306533, 4.557054712572182)]",True,False,,,corte,True,256,30
+73868748662518055290,ciclo_movimiento,[],,3,1,2,"['derecha', 'izquierda']","[(4.023054741353619, 4.174040570146564), (4.273054741353619, 4.174040570146564)]",False,False,,,corte,True,256,25
+73868748662518055348,ciclo_movimiento,[],,7,5,2,"['derecha', 'izquierda']","[(2.4676023172480326, 9.749198075456674), (2.7176023172480326, 9.749198075456674)]",False,False,,,corte,True,256,47

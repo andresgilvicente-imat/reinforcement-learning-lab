@@ -1,0 +1,9 @@
+{
+  "colocaciones_entrenamiento": 17440,
+  "colocaciones_validacion_periodica": 64,
+  "colocaciones_seleccion": 160,
+  "colocaciones_test": 384,
+  "test_en_entrenamiento": 0,
+  "test_en_validacion": 0,
+  "test_en_seleccion": 0
+}

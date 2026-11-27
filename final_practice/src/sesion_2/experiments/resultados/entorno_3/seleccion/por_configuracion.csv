@@ -1,0 +1,4 @@
+run_id,semillas,tasa_exito,desv_tasa_exito,pasos_medios_exitos,tasa_choque
+transfer-valor-n3-lr2,2,0.9875,0.0,39.22151898734177,0.0
+valor-n3,2,0.940625,0.003124999999999989,40.44309050772627,0.0
+transfer-valor-n3,2,0.93125,0.025000000000000022,38.545548794230335,0.0

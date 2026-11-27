@@ -1,0 +1,23 @@
+{
+  "entorno": 3,
+  "conjunto": "validacion",
+  "seed_eval": 9113,
+  "limite_auxiliar": 256,
+  "modelo": "/home/jorge/ICAI/RL_LABS/reinforcement-learning-lab/final_practice/src/sesion_2/experiments/resultados/entorno_3/transfer-valor-n3_seed_42/mejor_modelo.zip",
+  "episodios": 160,
+  "tasa_exito": 0.95625,
+  "tasa_choque": 0.0,
+  "tasa_entrega_fallida": 0.0,
+  "tasa_truncamiento": 0.0,
+  "tasa_corte_evaluacion": 0.04375,
+  "tasa_recogida": 0.975,
+  "tasa_recogidas_entregadas": 0.9807692307692307,
+  "pasos_hasta_recogida": 17.108974358974358,
+  "pasos_desde_recogida": 21.745098039215687,
+  "pasos_medios": 48.46875,
+  "desv_pasos": 45.58013847540944,
+  "pasos_medios_exitos": 38.97385620915033,
+  "desv_pasos_exitos": 10.581120017083517,
+  "retorno_medio": -2.420427984016026,
+  "fraccion_sin_efecto": 0.0291424887169568
+}

@@ -1,0 +1,147 @@
+{
+  "entorno": 2,
+  "promocion": false,
+  "elegido": "entorno_2/valor-n3-lineal_seed_42/mejor_modelo.zip",
+  "original": "entorno_2/valor-n3-lineal_seed_42/mejor_modelo.zip",
+  "mejor_binario": "cierre-v2/entorno_2/binaria-v2_seed_17/mejor_modelo.zip",
+  "media_binaria": {
+    "tasa_exito": 0.966796875,
+    "tasa_choque": 0.0048828125,
+    "tasa_entrega_fallida": 0.0,
+    "exceso_media": 0.49473039215686276
+  },
+  "modelos": {
+    "original": {
+      "episodios": 512,
+      "exitos": 499,
+      "tasa_exito": 0.974609375,
+      "ic95_exito_wilson": [
+        0.9570473392668003,
+        0.9851026017462446
+      ],
+      "ic95_choque_wilson": [
+        0.0,
+        0.007446975722882739
+      ],
+      "tasa_choque": 0.0,
+      "tasa_entrega_fallida": 0.013671875,
+      "tasa_truncamiento": 0.0,
+      "tasa_corte": 0.01171875,
+      "pasos_dqn_media_global": 41.037109375,
+      "pasos_dqn_mediana_global": 38.0,
+      "pasos_minimos_media_exitos": 36.91382765531062,
+      "pasos_minimos_mediana_exitos": 36.0,
+      "pasos_dqn_media_exitos": 38.496993987975955,
+      "pasos_dqn_mediana_exitos": 38.0,
+      "exceso_media": 1.5831663326653307,
+      "exceso_mediana": 1.0,
+      "exceso_de": 2.165172773861273,
+      "exceso_maximo": 13,
+      "exceso_percentiles": {
+        "5": 0.0,
+        "25": 0.0,
+        "50": 1.0,
+        "75": 2.0,
+        "90": 4.0,
+        "95": 7.0,
+        "99": 9.019999999999982
+      },
+      "trayectorias_optimas": 221,
+      "tasa_optimas_exitos": 0.44288577154308617,
+      "tasa_optimas_global": 0.431640625,
+      "eficiencia_media_exitos": 0.960260828785607,
+      "eficiencia_global": 0.9358792061797225,
+      "tasa_recogida": 0.98828125,
+      "pasos_media_recogida_exitos": 14.19438877755511,
+      "pasos_media_transporte_exitos": 24.302605210420843
+    },
+    "binaria-v2_seed_42": {
+      "episodios": 512,
+      "exitos": 480,
+      "tasa_exito": 0.9375,
+      "ic95_exito_wilson": [
+        0.9131004927359688,
+        0.9553834035065087
+      ],
+      "ic95_choque_wilson": [
+        0.0030422019296557977,
+        0.0199134147975569
+      ],
+      "tasa_choque": 0.0078125,
+      "tasa_entrega_fallida": 0.0,
+      "tasa_truncamiento": 0.0,
+      "tasa_corte": 0.0546875,
+      "pasos_dqn_media_global": 49.35546875,
+      "pasos_dqn_mediana_global": 37.5,
+      "pasos_minimos_media_exitos": 36.85,
+      "pasos_minimos_mediana_exitos": 36.0,
+      "pasos_dqn_media_exitos": 37.670833333333334,
+      "pasos_dqn_mediana_exitos": 37.0,
+      "exceso_media": 0.8208333333333333,
+      "exceso_mediana": 0.0,
+      "exceso_de": 1.6282606176189638,
+      "exceso_maximo": 9,
+      "exceso_percentiles": {
+        "5": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 1.0,
+        "90": 3.0,
+        "95": 4.0,
+        "99": 8.0
+      },
+      "trayectorias_optimas": 328,
+      "tasa_optimas_exitos": 0.6833333333333333,
+      "tasa_optimas_global": 0.640625,
+      "eficiencia_media_exitos": 0.9796757168411817,
+      "eficiencia_global": 0.9184459845386078,
+      "tasa_recogida": 0.9375,
+      "pasos_media_recogida_exitos": 12.735416666666667,
+      "pasos_media_transporte_exitos": 24.935416666666665
+    },
+    "binaria-v2_seed_17": {
+      "episodios": 512,
+      "exitos": 510,
+      "tasa_exito": 0.99609375,
+      "ic95_exito_wilson": [
+        0.985870592855346,
+        0.9989281109196063
+      ],
+      "ic95_choque_wilson": [
+        0.000344857761543375,
+        0.010979278212421853
+      ],
+      "tasa_choque": 0.001953125,
+      "tasa_entrega_fallida": 0.0,
+      "tasa_truncamiento": 0.0,
+      "tasa_corte": 0.001953125,
+      "pasos_dqn_media_global": 37.56640625,
+      "pasos_dqn_mediana_global": 36.0,
+      "pasos_minimos_media_exitos": 37.04117647058823,
+      "pasos_minimos_mediana_exitos": 36.0,
+      "pasos_dqn_media_exitos": 37.20980392156863,
+      "pasos_dqn_mediana_exitos": 36.0,
+      "exceso_media": 0.16862745098039217,
+      "exceso_mediana": 0.0,
+      "exceso_de": 0.5267325086958577,
+      "exceso_maximo": 2,
+      "exceso_percentiles": {
+        "5": 0.0,
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0,
+        "90": 0.10000000000002274,
+        "95": 2.0,
+        "99": 2.0
+      },
+      "trayectorias_optimas": 459,
+      "tasa_optimas_exitos": 0.9,
+      "tasa_optimas_global": 0.896484375,
+      "eficiencia_media_exitos": 0.9957417921702223,
+      "eficiencia_global": 0.9918521757945573,
+      "tasa_recogida": 0.99609375,
+      "pasos_media_recogida_exitos": 12.492156862745098,
+      "pasos_media_transporte_exitos": 24.71764705882353
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "episodios": 384,
+  "fallos": 6,
+  "coincidencias": 6,
+  "por_categoria": {
+    "soltar_sin_carga": 1,
+    "recogida_fuera_de_alcance": 3,
+    "ciclo_movimiento": 2
+  },
+  "casos": [
+    {
+      "seed": 36893506366670372883,
+      "categoria": "soltar_sin_carga",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 1,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "soltar"
+      ],
+      "posiciones_ciclo": [
+        [
+          4.936223986666717,
+          8.859629902316776
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 26
+    },
+    {
+      "seed": 36893506366670373099,
+      "categoria": "recogida_fuera_de_alcance",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 1,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "coger"
+      ],
+      "posiciones_ciclo": [
+        [
+          2.674909573704052,
+          0.45991255095849015
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 37
+    },
+    {
+      "seed": 36893506366670373108,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 2,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          5.554712584146045,
+          5.911365569393576
+        ],
+        [
+          5.554712584146045,
+          6.161365569393576
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 34
+    },
+    {
+      "seed": 36893506366670373193,
+      "categoria": "recogida_fuera_de_alcance",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 16,
+      "inicio_ciclo_indice_0": 15,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "coger"
+      ],
+      "posiciones_ciclo": [
+        [
+          1.5282849695151608,
+          5.079597659127632
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 39
+    },
+    {
+      "seed": 36893506366670373214,
+      "categoria": "ciclo_movimiento",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 20,
+      "inicio_ciclo_indice_0": 18,
+      "periodo": 2,
+      "acciones_ciclo": [
+        "arriba",
+        "abajo"
+      ],
+      "posiciones_ciclo": [
+        [
+          7.683614038152328,
+          6.484843435007699
+        ],
+        [
+          7.683614038152328,
+          6.734843435007699
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 44
+    },
+    {
+      "seed": 36893506366670373237,
+      "categoria": "recogida_fuera_de_alcance",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 1,
+      "inicio_ciclo_indice_0": 0,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "coger"
+      ],
+      "posiciones_ciclo": [
+        [
+          0.20987360334007904,
+          0.585492669558705
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "truncamiento",
+      "coincide": true,
+      "pasos_dqn": 20000,
+      "pasos_minimos": 46
+    }
+  ]
+}

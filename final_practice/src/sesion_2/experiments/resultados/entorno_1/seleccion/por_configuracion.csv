@@ -1,0 +1,3 @@
+run_id,semillas,tasa_exito,desv_tasa_exito,pasos_medios_exitos,tasa_choque
+shaping-n3-lineal,2,1.0,0.0,13.234375,0.0
+shaping-n3-tres-fases,2,1.0,0.0,13.940625,0.0

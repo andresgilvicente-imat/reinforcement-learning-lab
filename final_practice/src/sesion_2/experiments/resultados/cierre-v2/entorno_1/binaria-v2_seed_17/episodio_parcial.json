@@ -1,0 +1,31 @@
+{
+  "seed": null,
+  "retorno": 0.5832923948764801,
+  "pasos": 4,
+  "evento_final": "",
+  "exito": false,
+  "truncado": false,
+  "corte_evaluacion": false,
+  "recogidas": 0,
+  "sin_efecto": 0,
+  "paso_recogida": null,
+  "pasos_recogida_entrega": null,
+  "posicion_inicial": [
+    5.92095422744751,
+    6.833841323852539
+  ],
+  "objetos_iniciales": [
+    [
+      2.0,
+      3.0
+    ],
+    [
+      5.0,
+      2.0
+    ],
+    [
+      8.0,
+      4.0
+    ]
+  ]
+}

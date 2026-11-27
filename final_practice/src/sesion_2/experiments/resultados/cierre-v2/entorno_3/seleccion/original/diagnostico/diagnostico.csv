@@ -1,0 +1,13 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+73868748662518054920,soltar_sin_carga,[],,1,0,1,['soltar'],"[(5.002278682107408, 9.480651748629372)]",False,False,,,corte,True,256,33
+73868748662518054934,recogida_fuera_de_alcance,[],,4,3,1,['coger'],"[(9.62142598389825, 9.638657353266805)]",False,False,,,corte,True,256,44
+73868748662518054953,ciclo_movimiento,['recogida_disponible_no_ejecutada'],,14,12,2,"['derecha', 'izquierda']","[(4.228233108031043, 5.440823756016385), (4.478233108031043, 5.440823756016385)]",True,False,,,corte,True,256,30
+73868748662518054960,soltar_sin_carga,[],,4,3,1,['soltar'],"[(4.945640946651123, 9.412377827126512)]",False,False,,,corte,True,256,45
+73868748662518055061,soltar_sin_carga,[],,7,6,1,['soltar'],"[(4.888518399033779, 8.95233918364845)]",False,False,,,corte,True,256,41
+73868748662518055062,soltar_sin_carga,[],,1,0,1,['soltar'],"[(4.951228193683465, 9.520770630313049)]",False,False,,,corte,True,256,36
+73868748662518055145,recogida_fuera_de_alcance,[],,13,12,1,['coger'],"[(1.4849990056053188, 2.385449085145935)]",False,False,,,corte,True,256,35
+73868748662518055225,ciclo_movimiento,[],,3,1,2,"['derecha', 'izquierda']","[(3.6344307945105894, 7.358429568363662), (3.8844307945105894, 7.358429568363662)]",False,False,,,corte,True,256,39
+73868748662518055285,soltar_sin_carga,[],,2,1,1,['soltar'],"[(3.728004518056089, 0.5689795231528991)]",False,False,,,corte,True,256,37
+73868748662518055326,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(1.1572815974952062, 4.387315519900014)]",False,False,,,corte,True,256,27
+73868748662518055337,ciclo_movimiento,[],,5,3,2,"['derecha', 'izquierda']","[(1.2373799582716583, 4.808230710112405), (1.4873799582716583, 4.808230710112405)]",False,False,,,corte,True,256,38
+73868748662518055376,ciclo_movimiento,[],,18,16,2,"['izquierda', 'derecha']","[(1.4756896789876066, 5.139669923085217), (1.2256896789876066, 5.139669923085217)]",False,False,,,corte,True,256,41

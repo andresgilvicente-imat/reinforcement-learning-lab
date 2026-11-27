@@ -1,0 +1,12 @@
+{
+  "segundos": 265.83935407399986,
+  "interacciones": 400000,
+  "segundos_validacion": 1.1533001390000663,
+  "segundos_checkpoints": 0.2505800819999422,
+  "segundos_entrenamiento_aprox": 264.43547385299985,
+  "episodios_ejecucion": 9493,
+  "actualizaciones": 199500,
+  "dispositivo": "cpu",
+  "epsilon_final": 0.03,
+  "ultimo_checkpoint": "dqn_400000_steps"
+}

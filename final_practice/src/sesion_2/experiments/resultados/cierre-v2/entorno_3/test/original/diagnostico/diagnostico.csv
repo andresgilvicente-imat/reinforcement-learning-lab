@@ -1,0 +1,27 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+92315471815441907834,ciclo_movimiento,[],,3,1,2,"['derecha', 'izquierda']","[(5.0849939570954605, 6.286418956237437), (5.3349939570954605, 6.286418956237437)]",False,False,,,truncamiento,True,20000,21
+92315471815441907835,soltar_sin_carga,[],,3,2,1,['soltar'],"[(1.5329370095773076, 1.5152497564095648)]",False,False,,,truncamiento,True,20000,38
+92315471815441907842,soltar_sin_carga,[],,13,12,1,['soltar'],"[(1.4763404631698767, 2.6988924370467395)]",False,False,,,truncamiento,True,20000,45
+92315471815441907844,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(0.2602373280995032, 0.9758189683371035)]",False,False,,,truncamiento,True,20000,44
+92315471815441908002,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(1.679190552761845, 5.0817654906137655)]",False,False,,,truncamiento,True,20000,32
+92315471815441908037,soltar_sin_carga,[],,3,2,1,['soltar'],"[(5.446813871452061, 9.624401861175208)]",False,False,,,truncamiento,True,20000,42
+92315471815441908082,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(2.306420197509604, 0.31044689717133844)]",False,False,,,truncamiento,True,20000,38
+92315471815441908098,soltar_sin_carga,[],,2,1,1,['soltar'],"[(1.3900528191650012, 2.1908990521338767)]",False,False,,,truncamiento,True,20000,36
+92315471815441908127,recogida_fuera_de_alcance,[],,30,29,1,['coger'],"[(7.358562320834921, 5.7476734647327365)]",False,False,,,truncamiento,True,20000,36
+92315471815441908138,entrega_fuera_de_zona,[],entrega_fallida,48,,,[],[],False,True,"(6.928661792736843, 8.999144180888731)",True,entrega_fallida,True,48,45
+92315471815441908150,ciclo_movimiento,[],,3,1,2,"['izquierda', 'derecha']","[(4.230332517066777, 4.1426438538378365), (3.9803325170667767, 4.1426438538378365)]",False,False,,,truncamiento,True,20000,22
+92315471815441908162,soltar_sin_carga,[],,1,0,1,['soltar'],"[(1.6023230480958863, 5.996486020608432)]",False,False,,,truncamiento,True,20000,31
+92315471815441908213,recogida_fuera_de_alcance,[],,1,0,1,['coger'],"[(9.799629113673227, 9.751349370460378)]",False,False,,,truncamiento,True,20000,49
+92315471815441908214,ciclo_movimiento,[],,10,8,2,"['derecha', 'izquierda']","[(1.140383206743119, 5.169938494785175), (1.390383206743119, 5.169938494785175)]",False,False,,,truncamiento,True,20000,46
+92315471815441908222,ciclo_movimiento,[],,7,5,2,"['derecha', 'izquierda']","[(4.385621515102308, 6.165482487775092), (4.635621515102308, 6.165482487775092)]",False,False,,,truncamiento,True,20000,24
+92315471815441908245,recogida_fuera_de_alcance,[],,8,7,1,['coger'],"[(1.5765242762337828, 4.238003148498309)]",False,False,,,truncamiento,True,20000,35
+92315471815441908331,ciclo_movimiento,[],,11,9,2,"['izquierda', 'derecha']","[(4.515168876738495, 5.088585819968501), (4.265168876738495, 5.088585819968501)]",False,False,,,truncamiento,True,20000,35
+92315471815441908339,recogida_fuera_de_alcance,[],,3,2,1,['coger'],"[(0.9442823699661042, 0.4560231452205102)]",False,False,,,truncamiento,True,20000,46
+92315471815441908354,soltar_sin_carga,[],,7,6,1,['soltar'],"[(5.105043070183075, 9.05193497797655)]",False,False,,,truncamiento,True,20000,32
+92315471815441908380,recogida_fuera_de_alcance,[],,3,2,1,['coger'],"[(9.584892642835003, 9.635577166975217)]",False,False,,,truncamiento,True,20000,53
+92315471815441908542,soltar_sin_carga,[],,2,1,1,['soltar'],"[(1.4789254079219316, 2.183421391032046)]",False,False,,,truncamiento,True,20000,36
+92315471815441908561,soltar_sin_carga,[],,11,10,1,['soltar'],"[(1.5983294085607467, 5.498233451468084)]",False,False,,,truncamiento,True,20000,43
+92315471815441908594,soltar_sin_carga,[],,6,5,1,['soltar'],"[(4.754098584009072, 9.514505656544992)]",False,False,,,truncamiento,True,20000,38
+92315471815441908643,ciclo_movimiento,[],,11,9,2,"['arriba', 'abajo']","[(2.51632374041362, 3.6295616062578087), (2.51632374041362, 3.8795616062578087)]",False,False,,,truncamiento,True,20000,25
+92315471815441908650,recogida_fuera_de_alcance,[],,8,7,1,['coger'],"[(1.5744109938229522, 5.500598267095973)]",False,False,,,truncamiento,True,20000,29
+92315471815441908653,ciclo_movimiento,[],,10,8,2,"['arriba', 'abajo']","[(2.510414181576788, 3.8099550759999774), (2.510414181576788, 4.059955075999977)]",False,False,,,truncamiento,True,20000,23

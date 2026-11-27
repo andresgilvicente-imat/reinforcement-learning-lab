@@ -1,0 +1,23 @@
+{
+  "entorno": 2,
+  "conjunto": "seleccion",
+  "seed_eval": 19039113,
+  "limite_auxiliar": 256,
+  "modelo": "/home/jorge/ICAI/RL_LABS/reinforcement-learning-lab/final_practice/src/sesion_2/experiments/resultados/cierre-v2/entorno_2/binaria-v2_seed_17/mejor_modelo.zip",
+  "episodios": 512,
+  "tasa_exito": 0.99609375,
+  "tasa_choque": 0.001953125,
+  "tasa_entrega_fallida": 0.0,
+  "tasa_truncamiento": 0.0,
+  "tasa_corte_evaluacion": 0.001953125,
+  "tasa_recogida": 0.99609375,
+  "tasa_recogidas_entregadas": 1.0,
+  "pasos_hasta_recogida": 12.492156862745098,
+  "pasos_desde_recogida": 24.71764705882353,
+  "pasos_medios": 37.56640625,
+  "desv_pasos": 11.931751085233087,
+  "pasos_medios_exitos": 37.20980392156863,
+  "desv_pasos_exitos": 6.827934401914488,
+  "retorno_medio": -0.15661215966101266,
+  "fraccion_sin_efecto": 0.0
+}

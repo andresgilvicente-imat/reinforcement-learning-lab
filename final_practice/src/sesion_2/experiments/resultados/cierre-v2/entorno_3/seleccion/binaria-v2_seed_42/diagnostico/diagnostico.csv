@@ -1,0 +1,5 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+73868748662518054964,soltar_sin_carga,[],,4,3,1,['soltar'],"[(5.594160783627984, 5.864609649916181)]",False,False,,,corte,True,256,46
+73868748662518054982,ciclo_movimiento,[],,2,0,2,"['arriba', 'abajo']","[(1.5944665622322316, 0.3855780423519811), (1.5944665622322316, 0.6355780423519811)]",False,False,,,corte,True,256,41
+73868748662518055076,ciclo_movimiento,[],,4,2,2,"['abajo', 'arriba']","[(2.2842236981231485, 0.6395597951819412), (2.2842236981231485, 0.38955979518194117)]",False,False,,,corte,True,256,39
+73868748662518055325,ciclo_movimiento,[],,14,12,2,"['derecha', 'izquierda']","[(8.396492537615174, 6.411942322070832), (8.646492537615174, 6.411942322070832)]",False,True,,,corte,True,256,28

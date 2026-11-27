@@ -1,0 +1,13 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+92315471815441907736,soltar_sin_carga,[],,10,9,1,['soltar'],"[(5.574976110531371, 6.126587589639851)]",False,False,,,truncamiento,True,20000,29
+92315471815441908067,recogida_fuera_de_alcance,[],,9,8,1,['coger'],"[(5.307417273682524, 2.977165139839671)]",False,False,,,truncamiento,True,20000,41
+92315471815441908118,ciclo_movimiento,[],,10,8,2,"['abajo', 'arriba']","[(8.575691344376935, 7.010300735674274), (8.575691344376935, 6.760300735674274)]",False,False,,,truncamiento,True,20000,51
+92315471815441908142,recogida_fuera_de_alcance,[],,7,6,1,['coger'],"[(5.460327837616953, 6.230844651965356)]",False,False,,,truncamiento,True,20000,19
+92315471815441908173,ciclo_movimiento,[],,5,3,2,"['derecha', 'izquierda']","[(5.546655257748618, 7.086704195734399), (5.796655257748618, 7.086704195734399)]",False,False,,,truncamiento,True,20000,39
+92315471815441908247,ciclo_movimiento,[],,16,14,2,"['derecha', 'izquierda']","[(8.445726531540664, 6.401945857482379), (8.695726531540664, 6.401945857482379)]",False,True,,,truncamiento,True,20000,30
+92315471815441908340,ciclo_movimiento,[],,8,6,2,"['abajo', 'arriba']","[(8.342364391628985, 6.5895204797494795), (8.342364391628985, 6.3395204797494795)]",False,False,,,truncamiento,True,20000,43
+92315471815441908547,ciclo_movimiento,[],,35,33,2,"['izquierda', 'derecha']","[(8.695299694521164, 6.419154255937161), (8.445299694521164, 6.419154255937161)]",False,True,,,truncamiento,True,20000,46
+92315471815441908565,ciclo_movimiento,[],,20,18,2,"['izquierda', 'derecha']","[(8.73681875903162, 6.3122875958323466), (8.48681875903162, 6.3122875958323466)]",False,True,,,truncamiento,True,20000,33
+92315471815441908598,ciclo_movimiento,[],,4,2,2,"['arriba', 'abajo']","[(5.864670015288352, 5.4592197916043075), (5.864670015288352, 5.7092197916043075)]",False,False,,,truncamiento,True,20000,23
+92315471815441908625,ciclo_movimiento,[],,8,6,2,"['derecha', 'izquierda']","[(3.9470624193053627, 3.6911507674465676), (4.197062419305363, 3.6911507674465676)]",False,False,,,truncamiento,True,20000,32
+92315471815441908659,ciclo_movimiento,[],,2,0,2,"['arriba', 'abajo']","[(9.746775912158617, 0.6843145339548496), (9.746775912158617, 0.9343145339548496)]",False,False,,,truncamiento,True,20000,45

@@ -1,0 +1,7 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+73868748662518054953,ciclo_movimiento,[],,3,1,2,"['izquierda', 'derecha']","[(1.4746009645060565, 0.9809754414839535), (1.2246009645060565, 0.9809754414839535)]",False,False,,,corte,True,256,8
+73868748662518054967,ciclo_movimiento,['recogida_disponible_no_ejecutada'],,4,2,2,"['abajo', 'arriba']","[(5.556645078069928, 2.0841965436993224), (5.556645078069928, 1.8341965436993224)]",True,False,,,corte,True,256,1
+73868748662518055123,ciclo_movimiento,[],,2,0,2,"['derecha', 'izquierda']","[(3.306576952879453, 2.3458676231705407), (3.556576952879453, 2.3458676231705407)]",False,False,,,corte,True,256,5
+73868748662518055209,ciclo_movimiento,['recogida_disponible_no_ejecutada'],,3,1,2,"['abajo', 'arriba']","[(5.486630379169885, 1.7761699328463036), (5.486630379169885, 1.5261699328463036)]",True,False,,,corte,True,256,1
+73868748662518055302,ciclo_movimiento,['recogida_disponible_no_ejecutada'],,2,0,2,"['izquierda', 'derecha']","[(4.453173545147972, 2.5643835675009026), (4.203173545147972, 2.5643835675009026)]",True,False,,,corte,True,256,1
+73868748662518055341,ciclo_movimiento,['recogida_disponible_no_ejecutada'],,3,1,2,"['arriba', 'abajo']","[(5.550489342890803, 1.6619935895894786), (5.550489342890803, 1.9119935895894786)]",True,False,,,corte,True,256,2

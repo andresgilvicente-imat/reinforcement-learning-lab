@@ -1,0 +1,39 @@
+{
+  "entorno": 3,
+  "seed_seleccion": 9113,
+  "episodios": 160,
+  "limite_auxiliar": 256,
+  "configuracion": {
+    "run_id": "transfer-valor-n3-lr2",
+    "semillas": 2,
+    "tasa_exito": 0.9875,
+    "desv_tasa_exito": 0.0,
+    "pasos_medios_exitos": 39.22151898734177,
+    "tasa_choque": 0.0
+  },
+  "modelo_elegido": {
+    "run_id": "transfer-valor-n3-lr2",
+    "seed_entrenamiento": 17,
+    "entorno": 3,
+    "conjunto": "validacion",
+    "seed_eval": 9113,
+    "limite_auxiliar": 256,
+    "modelo": "/home/jorge/ICAI/RL_LABS/reinforcement-learning-lab/final_practice/src/sesion_2/experiments/resultados/entorno_3/transfer-valor-n3-lr2_seed_17/mejor_modelo.zip",
+    "episodios": 160,
+    "tasa_exito": 0.9875,
+    "tasa_choque": 0.0,
+    "tasa_entrega_fallida": 0.0,
+    "tasa_truncamiento": 0.0,
+    "tasa_corte_evaluacion": 0.0125,
+    "tasa_recogida": 0.9875,
+    "tasa_recogidas_entregadas": 1.0,
+    "pasos_hasta_recogida": 15.481012658227849,
+    "pasos_desde_recogida": 23.569620253164558,
+    "pasos_medios": 41.7625,
+    "desv_pasos": 25.53587855841267,
+    "pasos_medios_exitos": 39.050632911392405,
+    "desv_pasos_exitos": 8.485130305910683,
+    "retorno_medio": -1.4210876552344616,
+    "fraccion_sin_efecto": 0.03486979946123915
+  }
+}

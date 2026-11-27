@@ -1,0 +1,3 @@
+seed,categoria,etiquetas,evento_terminal_reproducido,pasos_simulados,inicio_ciclo_indice_0,periodo,acciones_ciclo,posiciones_ciclo,recogida_disponible_en_ciclo,recogida_observada,posicion_entrega_fallida,arriba_permite_entrega,evento_registrado,coincide,pasos_dqn,pasos_minimos
+73868748662518054937,ciclo_movimiento,[],,2,0,2,"['derecha', 'izquierda']","[(4.741424850385854, 0.5898280017679198), (4.991424850385854, 0.5898280017679198)]",False,False,,,corte,True,256,37
+73868748662518055356,otros,[],choque,1,,,[],[],False,False,,,choque,True,1,30

@@ -1,0 +1,88 @@
+{
+  "episodios": 512,
+  "fallos": 3,
+  "coincidencias": 3,
+  "por_categoria": {
+    "recogida_fuera_de_alcance": 3
+  },
+  "casos": [
+    {
+      "seed": 73868748662518054930,
+      "categoria": "recogida_fuera_de_alcance",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 8,
+      "inicio_ciclo_indice_0": 7,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "coger"
+      ],
+      "posiciones_ciclo": [
+        [
+          7.835900274269421,
+          6.377723135630674
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 16
+    },
+    {
+      "seed": 73868748662518055070,
+      "categoria": "recogida_fuera_de_alcance",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 4,
+      "inicio_ciclo_indice_0": 3,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "coger"
+      ],
+      "posiciones_ciclo": [
+        [
+          7.916884147846192,
+          6.3833596717253
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 12
+    },
+    {
+      "seed": 73868748662518055346,
+      "categoria": "recogida_fuera_de_alcance",
+      "etiquetas": [],
+      "evento_terminal_reproducido": null,
+      "pasos_simulados": 13,
+      "inicio_ciclo_indice_0": 12,
+      "periodo": 1,
+      "acciones_ciclo": [
+        "coger"
+      ],
+      "posiciones_ciclo": [
+        [
+          7.962956740794964,
+          6.403772245674778
+        ]
+      ],
+      "recogida_disponible_en_ciclo": false,
+      "recogida_observada": false,
+      "posicion_entrega_fallida": null,
+      "arriba_permite_entrega": null,
+      "evento_registrado": "corte",
+      "coincide": true,
+      "pasos_dqn": 256,
+      "pasos_minimos": 23
+    }
+  ]
+}
