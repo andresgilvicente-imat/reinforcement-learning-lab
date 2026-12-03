@@ -32,7 +32,33 @@ def episodio_q_learning(env, Q, alpha, gamma, epsilon, rng):
     #   * El target usa np.max(Q[next_state]) en vez de Q[next_state,
     #     next_action]: por eso Q-learning es off-policy.
 
-    raise NotImplementedError("Completa episodio_q_learning.")
+    state, _ = env.reset()
+    retorno = 0.0
+    pasos = 0
+    success = False
+
+    while True:
+
+        action = epsilon_greedy(Q, state, epsilon, rng)
+
+        next_state, reward, terminated, truncated, _ = env.step(action)
+        retorno += reward
+        pasos += 1
+
+        if terminated or truncated:
+            target = reward
+            success = es_exito(env, reward, terminated)
+        else:
+            target = reward + gamma * np.max(Q[next_state])
+
+        Q[state, action] += alpha * (target - Q[state, action])
+
+        if terminated or truncated:
+            break
+
+        state = next_state
+
+    return retorno, pasos, success
 
     # END CODE HERE
     # ============================================================
